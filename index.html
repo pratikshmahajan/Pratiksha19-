@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wanderlust Travel — Discover Your Next Adventure</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="logo">
+        <span class="logo-icon">✦</span> Wanderlust
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#destinations">Destinations</a></li>
+        <li><a href="#packages">Packages</a></li>
+        <li><a href="#booking">Book Now</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-tagline">The World is Waiting</p>
+      <h1 class="hero-title">Travel Beyond<br /><em>Imagination</em></h1>
+      <p class="hero-sub">Curated journeys to the world's most extraordinary destinations. Handpicked experiences, seamless planning.</p>
+      <div class="hero-cta">
+        <a href="#booking" class="btn btn-primary">Start Your Journey</a>
+        <a href="#packages" class="btn btn-outline">Explore Packages</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Happy Travelers</span></div>
+      <div class="stat"><span class="stat-num">80+</span><span class="stat-label">Destinations</span></div>
+      <div class="stat"><span class="stat-num">15</span><span class="stat-label">Years Experience</span></div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SEARCH BAR -->
+  <section class="search-section" id="search">
+    <div class="search-card">
+      <div class="search-tabs">
+        <button class="tab active" data-tab="flight">✈ Flight + Hotel</button>
+        <button class="tab" data-tab="hotel">🏨 Hotel Only</button>
+        <button class="tab" data-tab="tour">🗺 Tour Package</button>
+      </div>
+      <form class="search-form" id="searchForm">
+        <div class="search-fields">
+          <div class="field-group">
+            <label>From</label>
+            <input type="text" placeholder="City or Airport" />
+          </div>
+          <div class="field-group">
+            <label>To</label>
+            <input type="text" placeholder="Destination" />
+          </div>
+          <div class="field-group">
+            <label>Check-in</label>
+            <input type="date" />
+          </div>
+          <div class="field-group">
+            <label>Check-out</label>
+            <input type="date" />
+          </div>
+          <div class="field-group">
+            <label>Travelers</label>
+            <select>
+              <option>1 Adult</option>
+              <option>2 Adults</option>
+              <option>2 Adults, 1 Child</option>
+              <option>2 Adults, 2 Children</option>
+              <option>Group (5+)</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary search-btn">Search →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="section destinations" id="destinations">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Where to next?</p>
+        <h2 class="section-title">Top Destinations</h2>
+        <p class="section-desc">From sun-drenched coasts to ancient mountain trails — handpicked for the modern explorer.</p>
+      </div>
+      <div class="destinations-grid">
+        <div class="dest-card dest-large" data-dest="Santorini">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1570077188670-e3a8d69ac5ff?w=800&q=80')"></div>
+          <div class="dest-info">
+            <span class="dest-tag">Europe</span>
+            <h3>Santorini</h3>
+            <p>Greece</p>
+            <span class="dest-price">from ₹85,000</span>
+          </div>
+        </div>
+        <div class="dest-card" data-dest="Bali">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=600&q=80')"></div>
+          <div class="dest-info">
+            <span class="dest-tag">Asia</span>
+            <h3>Bali</h3>
+            <p>Indonesia</p>
+            <span class="dest-price">from ₹55,000</span>
+          </div>
+        </div>
+        <div class="dest-card" data-dest="Maldives">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=600&q=80')"></div>
+          <div class="dest-info">
+            <span class="dest-tag">Island</span>
+            <h3>Maldives</h3>
+            <p>South Asia</p>
+            <span class="dest-price">from ₹1,20,000</span>
+          </div>
+        </div>
+        <div class="dest-card" data-dest="Paris">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600&q=80')"></div>
+          <div class="dest-info">
+            <span class="dest-tag">Europe</span>
+            <h3>Paris</h3>
+            <p>France</p>
+            <span class="dest-price">from ₹95,000</span>
+          </div>
+        </div>
+        <div class="dest-card" data-dest="Kyoto">
+          <div class="dest-img" style="background-image: url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?w=600&q=80')"></div>
+          <div class="dest-info">
+            <span class="dest-tag">Asia</span>
+            <h3>Kyoto</h3>
+            <p>Japan</p>
+            <span class="dest-price">from ₹1,05,000</span>
+          </div>
+        </div>
+      </div>
+      <div class="text-center"><a href="#booking" class="btn btn-outline">View All Destinations</a></div>
+    </div>
+  </section>
+
+  <!-- PACKAGES -->
+  <section class="section packages" id="packages">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Handcrafted for you</p>
+        <h2 class="section-title">Featured Packages</h2>
+        <p class="section-desc">All-inclusive travel experiences designed to create memories that last a lifetime.</p>
+      </div>
+      <div class="packages-grid">
+        <div class="pkg-card">
+          <div class="pkg-badge">Best Seller</div>
+          <div class="pkg-img" style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80')"></div>
+          <div class="pkg-body">
+            <div class="pkg-meta"><span>🕐 7 Days</span><span>⭐ 4.9</span><span>🏨 5-Star</span></div>
+            <h3>Swiss Alps Escape</h3>
+            <p>Breathtaking alpine scenery, luxury chalets, fondue evenings, and pristine ski slopes.</p>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span class="price-label">Per Person</span>
+                <span class="price-val">₹1,45,000</span>
+              </div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-badge pkg-badge-gold">Luxury</div>
+          <div class="pkg-img" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=600&q=80')"></div>
+          <div class="pkg-body">
+            <div class="pkg-meta"><span>🕐 5 Days</span><span>⭐ 5.0</span><span>🏨 7-Star</span></div>
+            <h3>Dubai Luxe Experience</h3>
+            <p>Desert safaris, world-class dining, Burj Khalifa, and overwater bungalow stays.</p>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span class="price-label">Per Person</span>
+                <span class="price-val">₹2,10,000</span>
+              </div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+        <div class="pkg-card">
+          <div class="pkg-badge pkg-badge-green">Eco Trip</div>
+          <div class="pkg-img" style="background-image: url('https://images.unsplash.com/photo-1552895638-f7fe08d2f7d5?w=600&q=80')"></div>
+          <div class="pkg-body">
+            <div class="pkg-meta"><span>🕐 10 Days</span><span>⭐ 4.8</span><span>🏕 Eco Resort</span></div>
+            <h3>Amazon Rainforest Trek</h3>
+            <p>Guided wildlife expeditions, canopy walks, indigenous village stays & river cruises.</p>
+            <div class="pkg-footer">
+              <div class="pkg-price">
+                <span class="price-label">Per Person</span>
+                <span class="price-val">₹1,80,000</span>
+              </div>
+              <a href="#booking" class="btn btn-primary btn-sm">Book Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="section why-us">
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-text">
+          <p class="section-tag">Why Choose Us</p>
+          <h2 class="section-title">Travel Differently</h2>
+          <p>We don't just book trips — we craft journeys. Every detail is considered, every moment is curated for you.</p>
+          <a href="#booking" class="btn btn-primary" style="margin-top:2rem">Plan My Journey</a>
+        </div>
+        <div class="why-features">
+          <div class="feature-item">
+            <div class="feature-icon">🌍</div>
+            <div>
+              <h4>Expert Local Guides</h4>
+              <p>Our guides are natives who know hidden gems tourists never find.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">💰</div>
+            <div>
+              <h4>Best Price Guarantee</h4>
+              <p>Find it cheaper? We'll match it — and add a complimentary upgrade.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">🛡️</div>
+            <div>
+              <h4>Travel Insurance Included</h4>
+              <p>Comprehensive coverage on every booking — travel with total peace of mind.</p>
+            </div>
+          </div>
+          <div class="feature-item">
+            <div class="feature-icon">📞</div>
+            <div>
+              <h4>24/7 Concierge Support</h4>
+              <p>A real human available round the clock, wherever you are in the world.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING FORM -->
+  <section class="section booking" id="booking">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get Started</p>
+        <h2 class="section-title">Book Your Trip</h2>
+        <p class="section-desc">Fill in the details below and our travel experts will get back to you within 2 hours.</p>
+      </div>
+      <div class="booking-layout">
+        <form class="booking-form" id="bookingForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name *</label>
+              <input type="text" id="fname" placeholder="Arjun" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name *</label>
+              <input type="text" id="lname" placeholder="Sharma" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input type="email" id="email" placeholder="arjun@email.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone *</label>
+              <input type="tel" id="phone" placeholder="+91 98765 43210" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="destination">Destination *</label>
+              <select id="destination" required>
+                <option value="">Select a destination</option>
+                <option>Santorini, Greece</option>
+                <option>Bali, Indonesia</option>
+                <option>Maldives</option>
+                <option>Paris, France</option>
+                <option>Kyoto, Japan</option>
+                <option>Dubai, UAE</option>
+                <option>Swiss Alps</option>
+                <option>Amazon Rainforest</option>
+                <option>Other (mention below)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="package">Package Type</label>
+              <select id="package">
+                <option>Flight + Hotel</option>
+                <option>Hotel Only</option>
+                <option>Full Tour Package</option>
+                <option>Custom Itinerary</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="departure">Departure Date *</label>
+              <input type="date" id="departure" required />
+            </div>
+            <div class="form-group">
+              <label for="return">Return Date *</label>
+              <input type="date" id="return" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="adults">Adults</label>
+              <input type="number" id="adults" min="1" max="20" value="2" />
+            </div>
+            <div class="form-group">
+              <label for="children">Children</label>
+              <input type="number" id="children" min="0" max="10" value="0" />
+            </div>
+          </div>
+          <div class="form-group full-width">
+            <label for="budget">Budget Range (per person)</label>
+            <select id="budget">
+              <option>Under ₹50,000</option>
+              <option>₹50,000 – ₹1,00,000</option>
+              <option>₹1,00,000 – ₹2,00,000</option>
+              <option>₹2,00,000 – ₹5,00,000</option>
+              <option>Above ₹5,00,000 (Luxury)</option>
+            </select>
+          </div>
+          <div class="form-group full-width">
+            <label for="notes">Special Requests / Notes</label>
+            <textarea id="notes" rows="4" placeholder="Honeymoon package, wheelchair accessibility, dietary restrictions, special celebrations..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Submit Booking Request →</button>
+          <p class="form-note">✓ No payment required now &nbsp;·&nbsp; ✓ Free cancellation &nbsp;·&nbsp; ✓ 100% secure</p>
+        </form>
+        <div class="booking-sidebar">
+          <div class="sidebar-card">
+            <h4>📞 Talk to an Expert</h4>
+            <p>Prefer speaking directly with our team?</p>
+            <a href="tel:+918800001234" class="phone-link">+91 88000 01234</a>
+            <p class="avail">Available Mon–Sun, 8am–10pm IST</p>
+          </div>
+          <div class="sidebar-card">
+            <h4>✉️ Quick Email</h4>
+            <p>Send your query directly:</p>
+            <a href="mailto:hello@wanderlust.in" class="phone-link">hello@wanderlust.in</a>
+          </div>
+          <div class="sidebar-card trust-card">
+            <div class="trust-items">
+              <div class="trust-item">✓ IATA Certified Agency</div>
+              <div class="trust-item">✓ Ministry of Tourism Approved</div>
+              <div class="trust-item">✓ 4.9★ on Google (2,400+ reviews)</div>
+              <div class="trust-item">✓ Secure Payments (Razorpay)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section testimonials" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Real Stories</p>
+        <h2 class="section-title">What Travelers Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Our Maldives trip was absolutely flawless. Every resort, transfer, and surprise was perfectly arranged. Wanderlust made our honeymoon magical."</p>
+          <div class="testi-author">
+            <div class="avatar">PS</div>
+            <div>
+              <strong>Priya & Suresh</strong>
+              <span>Mumbai · Maldives Honeymoon</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"I was sceptical about a guided Japan tour but it exceeded all expectations. The local guide knew every temple and restaurant. Unforgettable 10 days."</p>
+          <div class="testi-author">
+            <div class="avatar">RG</div>
+            <div>
+              <strong>Rohan Gupta</strong>
+              <span>Delhi · Japan Cultural Tour</span>
+            </div>
+          </div>
+        </div>
+        <div class="testi-card">
+          <div class="stars">★★★★★</div>
+          <p>"Wanderlust handled everything — flights, hotels, safari, everything! Their 24/7 support saved us when our flight was cancelled. True professionals."</p>
+          <div class="testi-author">
+            <div class="avatar">AM</div>
+            <div>
+              <strong>Aisha Mohammed</strong>
+              <span>Pune · Africa Safari</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h3>Get Exclusive Deals</h3>
+          <p>Early-bird discounts, flash sales & curated travel inspiration — straight to your inbox.</p>
+        </div>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn-primary">Subscribe</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag">Get in Touch</p>
+        <h2 class="section-title">Find Us</h2>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="ci-icon">📍</span>
+            <div>
+              <h4>Office</h4>
+              <p>304, Travel Plaza, MG Road,<br />Pune, Maharashtra 411001</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">📞</span>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+918800001234">+91 88000 01234</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:hello@wanderlust.in">hello@wanderlust.in</a></p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="ci-icon">🕐</span>
+            <div>
+              <h4>Hours</h4>
+              <p>Mon – Sat: 9am – 7pm IST<br />Sun: 10am – 4pm IST</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link">Facebook</a>
+            <a href="#" class="social-link">Instagram</a>
+            <a href="#" class="social-link">YouTube</a>
+          </div>
+        </div>
+        <div class="map-placeholder">
+          <div class="map-inner">
+            <span>📍</span>
+            <p>Wanderlust Travel, Pune</p>
+            <a href="https://maps.google.com" target="_blank" class="btn btn-outline btn-sm">Open in Maps</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">✦ Wanderlust</a>
+          <p>Crafting extraordinary travel experiences since 2009. Your journey begins with a single step.</p>
+        </div>
+        <div class="footer-col">
+          <h5>Destinations</h5>
+          <ul>
+            <li><a href="#">Europe</a></li>
+            <li><a href="#">South Asia</a></li>
+            <li><a href="#">Middle East</a></li>
+            <li><a href="#">Americas</a></li>
+            <li><a href="#">Africa</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="#">Flight Booking</a></li>
+            <li><a href="#">Hotel Reservations</a></li>
+            <li><a href="#">Visa Assistance</a></li>
+            <li><a href="#">Travel Insurance</a></li>
+            <li><a href="#">Corporate Travel</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms & Conditions</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Wanderlust Travel. All rights reserved.</p>
+        <p>Made with ♥ in Pune, India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SUCCESS MODAL -->
+  <div class="modal" id="successModal">
+    <div class="modal-box">
+      <div class="modal-icon">✈️</div>
+      <h3>Booking Request Sent!</h3>
+      <p>Thank you! Our travel expert will contact you within 2 hours to confirm your itinerary.</p>
+      <button class="btn btn-primary" onclick="closeModal()">Continue Exploring</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
